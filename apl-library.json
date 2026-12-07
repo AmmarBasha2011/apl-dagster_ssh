@@ -2,7 +2,7 @@
   "name": "dagster_ssh",
   "package": "dagster-ssh",
   "version": "1.0.0",
-  "title": "مكتبة dagster_ssh — مكتبة dagster_ssh للغة APL للغة APL",
+  "title": "مكتبة dagster_ssh للغة APL",
   "description": "مكتبة dagster_ssh للغة APL. كلمات عربية للغة APL تلف حزمة dagster_ssh.",
   "entry": "dagster_ssh_funcs.py",
   "license": "PSF-2.0",
